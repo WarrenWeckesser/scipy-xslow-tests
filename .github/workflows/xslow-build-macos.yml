@@ -1,4 +1,4 @@
-name: scipy build, xslow tests
+name: scipy build macos, xslow tests
 
 on:
   workflow_dispatch:
