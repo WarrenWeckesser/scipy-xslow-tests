@@ -94,7 +94,7 @@ jobs:
         run: |
           cd scipy
           pwd
-          spin build
+          spin build -S-Dblas=accelerate
       - name: Test ${{ inputs.module1 }}
         if: ${{ inputs.module1 != 'none' }}
         run: |
